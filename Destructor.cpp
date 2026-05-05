@@ -22,3 +22,11 @@ angka :: angka ( int i ) // construktor
     arr = new int [i];
     isiData();
 }
+
+angka :: ~angka ()
+{
+    cout << endl;
+    cekData();
+    delete[] arr;
+    cout << " Alamat Array Sudah Dilepaskan " << endl;
+}
