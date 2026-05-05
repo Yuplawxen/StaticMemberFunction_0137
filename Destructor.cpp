@@ -38,3 +38,12 @@ void angka :: cekData ()
         cout << i << " = " << arr[i] << endl;
     }
 }
+
+int main ()
+{
+    angka belajarcpp(3);                        //Constructor dipanggil
+    angka *ptrBelajarcpp = new angka (5);       //Contructor dipanggil
+    delete ptrBelajarcpp;                       //Destructor dipanggil
+
+    return 0;
+}
