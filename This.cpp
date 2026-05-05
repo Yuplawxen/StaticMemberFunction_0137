@@ -5,5 +5,11 @@ class buku
 {
     string judul;
 
-}
+    public :
+        string setget (string judul)
+        {
+            this ->judul = judul; // nilai parameter "judul" untuk member variable 
+            return this -> judul ; // return variable judul
+        }
+};
 
